@@ -1,4 +1,4 @@
-FROM php:8.4-apache
+FROM php:8.5.14-apache
 
 # Install required dependencies for phpBB
 RUN apt-get update && apt-get install -y \
@@ -30,7 +30,7 @@ RUN curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2
 WORKDIR /var/www/html
 
 # Download phpBB
-RUN curl -L https://download.phpbb.com/pub/release/3.3/3.3.15/phpBB-3.3.15.zip -o phpbb.zip \
+RUN curl -L https://download.phpbb.com/pub/release/3.3/3.3.20/phpBB-3.3.20.zip -o phpbb.zip \
     && unzip phpbb.zip \
     && mv phpBB3/* ./ \
     && rm -rf phpbb.zip phpBB3
