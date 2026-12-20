@@ -12,7 +12,7 @@ RUN apt-get update && apt-get install -y \
     ca-certificates \
     unzip \
     && docker-php-ext-configure gd --with-freetype --with-jpeg \
-    && docker-php-ext-install gd pdo pdo_pgsql pgsql mbstring xml zip ftp \
+    && docker-php-ext-install gd pdo pdo_pgsql pgsql mbstring xml zip ftp 
 
 # Enable Apache mods
 RUN a2enmod rewrite headers
